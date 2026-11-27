@@ -10,16 +10,21 @@
 
 <a id="中文文档"></a>
 
-由 AdkSetup 开发的轻量实用工具集，专注解决日常开发与系统操作中的小问题，全部项目均已发布稳定版本。
+由 AdkSetup 开发的轻量实用工具集，专注解决日常开发与系统操作中的小问题。提供整套套件 ISO 一键下载，各项目均已发布稳定版本。
 
 ## 项目列表
 
 | 项目名称 | 简介 | 支持平台 | 状态 |
 |---|---|---|---|
-| [Real-Full-Installer](https://github.com/adksetup/Real-Full-Installer) | 完整安装包制作与静默安装工具，自动适配 brew / apt 包管理器（已发布 v0.2） | macOS / Linux | 已发布 |
+| [Real-Full-Installer](https://github.com/adksetup/Real-Full-Installer) | 完整安装包制作与静默安装工具，自动适配 brew / apt / choco / winget 包管理器（已发布 v0.3） | macOS / Linux / Windows | 已发布 |
 | [Pip-GUI](https://github.com/adksetup/Pip-GUI) | 图形化 Pip 包管理工具，可视化执行安装 / 卸载 / 检索（已发布 v0.1） | Windows / macOS / Linux | 已发布 |
-| [QPALZM-Web-Search](https://github.com/adksetup/QPALZM-Web-Search) | macOS/Windows 网页搜索 GUI 工具，支持百度、必应检索与自定义网址打开（已发布 v0.3） | macOS / Windows | 已发布 |
+| [QPALZM-Web-Search](https://github.com/adksetup/QPALZM-Web-Search) | macOS / Windows 网页搜索 GUI 工具，支持百度、必应检索与自定义网址打开（已发布 v0.3） | macOS / Windows | 已发布 |
 | [Brew-GUI](https://github.com/adksetup/Brew-GUI) | macOS / Linux 图形化 Homebrew 管理工具，无需敲终端命令（已发布 v0.1） | macOS / Linux | 已发布 |
+| [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer) | Toolkit 通用依赖安装器，一键安装全部工具的 Python 依赖（已发布 v0.1） | macOS / Windows / Linux | 已发布 |
+
+## 套件一键下载
+
+不想逐个下载？[Releases](../../releases) 提供 **QPALZM Toolkit Suite ISO**（约 253MB），包含全部工具的安装包，一次获取整套工具。
 
 ## 设计理念
 
@@ -35,10 +40,10 @@
 
 ## 注意事项
 
-- **Real-Full-Installer** 与 **Brew-GUI** 需系统已预先安装 Homebrew（macOS）或包管理器（Linux）
-- **QPALZM-Web-Search** 使用 macOS 原生 `open` 命令唤起浏览器，仅适配苹果系统
+- **Real-Full-Installer** 与 **Brew-GUI** 需系统已预先安装对应的包管理器（brew / apt / choco / winget）
+- **QPALZM-Web-Search** 与 **Real-Full-Installer** 在安装 / 卸载时会提示选择操作系统
 - **Pip-GUI** 在 Windows 下建议以管理员权限运行，以确保文件读写等操作正常
-- 部分工具在安装 / 卸载软件时可能需要终端密码授权
+- 依赖可使用 [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer) 一键安装
 - 所有工具均为个人开发，若遇到问题可在对应仓库提交 Issue
 
 ## 关于作者
@@ -49,16 +54,21 @@
 
 <a id="english-documentation"></a>
 
-A lightweight collection of practical utilities by AdkSetup, focused on solving small but annoying problems in everyday development and system operations. All projects have reached stable releases.
+A lightweight collection of practical utilities by AdkSetup, focused on solving small but annoying problems in everyday development and system operations. A full suite ISO is available for one-click download, and every project has reached a stable release.
 
 ## Project List
 
 | Project | Description | Platforms | Status |
 |---|---|---|---|
-| [Real-Full-Installer](https://github.com/adksetup/Real-Full-Installer) | Complete installer builder and silent installation tool, auto-adapts to brew / apt package managers (v0.2 released) | macOS / Linux | Released |
+| [Real-Full-Installer](https://github.com/adksetup/Real-Full-Installer) | Complete installer builder and silent installation tool, auto-adapts to brew / apt / choco / winget package managers (v0.3 released) | macOS / Linux / Windows | Released |
 | [Pip-GUI](https://github.com/adksetup/Pip-GUI) | Graphical Pip package manager for visual install / uninstall / search (v0.1 released) | Windows / macOS / Linux | Released |
 | [QPALZM-Web-Search](https://github.com/adksetup/QPALZM-Web-Search) | macOS / Windows web search GUI tool with Baidu, Bing search and custom URL opening (v0.3 released) | macOS / Windows | Released |
 | [Brew-GUI](https://github.com/adksetup/Brew-GUI) | Graphical Homebrew manager for macOS and Linux — no terminal required (v0.1 released) | macOS / Linux | Released |
+| [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer) | Universal dependency installer for the Toolkit — one click to install every tool's Python dependencies (v0.1 released) | macOS / Windows / Linux | Released |
+
+## One-Click Suite Download
+
+Don't want to download one by one? The [Releases](../../releases) page provides a **QPALZM Toolkit Suite ISO** (~253MB) containing the installers for every tool — get the whole suite at once.
 
 ## Design Philosophy
 
@@ -74,10 +84,10 @@ A lightweight collection of practical utilities by AdkSetup, focused on solving 
 
 ## Notes
 
-- **Real-Full-Installer** and **Brew-GUI** require Homebrew (macOS) or a system package manager (Linux) to be installed beforehand
-- **QPALZM-Web-Search** uses the native macOS `open` command to launch the browser, so it only works on Apple systems
+- **Real-Full-Installer** and **Brew-GUI** require the corresponding package manager (brew / apt / choco / winget) to be installed beforehand
+- **QPALZM-Web-Search** and **Real-Full-Installer** will prompt you to select your operating system when installing / uninstalling
 - **Pip-GUI** is recommended to run with administrator privileges on Windows to ensure normal file read/write operations
-- Some tools may require terminal password authorization when installing or uninstalling software
+- Dependencies can be installed in one click with [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer)
 - These are personal projects — if you run into a problem, please open an issue in the corresponding repository
 
 ## About the Author
