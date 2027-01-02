@@ -20,6 +20,7 @@
 | [Pip-GUI](https://github.com/adksetup/Pip-GUI) | 图形化 Pip 包管理工具，可视化执行安装 / 卸载 / 检索（已发布 v0.1） | Windows / macOS / Linux | 已发布 |
 | [QPALZM-Web-Search](https://github.com/adksetup/QPALZM-Web-Search) | macOS / Windows 网页搜索 GUI 工具，支持百度、必应检索与自定义网址打开（已发布 v0.3） | macOS / Windows | 已发布 |
 | [Brew-GUI](https://github.com/adksetup/Brew-GUI) | macOS / Linux 图形化 Homebrew 管理工具，无需敲终端命令（已发布 v0.1） | macOS / Linux | 已发布 |
+| [WinGet-GUI-Basic](https://github.com/adksetup/WinGet-GUI-Basic) | Windows 图形化 WinGet 包管理工具，可视化搜索 / 安装 / 卸载 / 更新（已发布 v0.1） | Windows | 已发布 |
 | [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer) | Toolkit 通用依赖安装器，一键安装全部工具的 Python 依赖（已发布 v0.1） | macOS / Windows / Linux | 已发布 |
 
 ## 套件一键下载
@@ -64,6 +65,7 @@ A lightweight collection of practical utilities by AdkSetup, focused on solving 
 | [Pip-GUI](https://github.com/adksetup/Pip-GUI) | Graphical Pip package manager for visual install / uninstall / search (v0.1 released) | Windows / macOS / Linux | Released |
 | [QPALZM-Web-Search](https://github.com/adksetup/QPALZM-Web-Search) | macOS / Windows web search GUI tool with Baidu, Bing search and custom URL opening (v0.3 released) | macOS / Windows | Released |
 | [Brew-GUI](https://github.com/adksetup/Brew-GUI) | Graphical Homebrew manager for macOS and Linux — no terminal required (v0.1 released) | macOS / Linux | Released |
+| [WinGet-GUI-Basic](https://github.com/adksetup/WinGet-GUI-Basic) | Graphical WinGet package manager for Windows — visual search / install / uninstall / upgrade (v0.1 released) | Windows | Released |
 | [QPALZM-Dependencies-Installer](https://github.com/adksetup/QPALZM-Dependencies-Installer) | Universal dependency installer for the Toolkit — one click to install every tool's Python dependencies (v0.1 released) | macOS / Windows / Linux | Released |
 
 ## One-Click Suite Download
