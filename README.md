@@ -25,7 +25,7 @@
 
 ## 套件一键下载
 
-不想逐个下载？[Releases](../../releases) 提供 **QPALZM Toolkit Suite ISO**（约 253MB），包含全部工具的安装包，一次获取整套工具。
+不想逐个下载？[Releases](../../releases) 提供 **QPALZM Toolkit Suite ISO**（v0.2，约 279MB），包含全部五款工具的安装包，一次获取整套工具。
 
 ## 设计理念
 
@@ -70,7 +70,7 @@ A lightweight collection of practical utilities by AdkSetup, focused on solving 
 
 ## One-Click Suite Download
 
-Don't want to download one by one? The [Releases](../../releases) page provides a **QPALZM Toolkit Suite ISO** (~253MB) containing the installers for every tool — get the whole suite at once.
+Don't want to download one by one? The [Releases](../../releases) page provides a **QPALZM Toolkit Suite ISO** (v0.2, ~279MB) containing the installers for all five tools — get the whole suite at once.
 
 ## Design Philosophy
 
